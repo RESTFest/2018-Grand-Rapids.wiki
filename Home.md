@@ -1,4 +1,4 @@
-## Welcome to RESTFest US (September 13 + 14-16, 2017)
+## Welcome to RESTFest Midwest (April 20-21, 2018)
 
 #### Location
 <a href="https://www.google.com/maps/place/Start+Garden/@42.9661537,-85.6699129,15z/data=!4m5!3m4!1s0x0:0x7a6a91c9a38e58fc!8m2!3d42.9661537!4d-85.6699129">
