@@ -4,7 +4,7 @@ This serves as a simple step-by-step guide on how to get involved in this year's
 
 ## Steps
 
-1. Register as an attendee here: https://2018.restfest.org/us/
+1. Register as an attendee here: https://2018.restfest.org/midwest/
 
 2. Create a people page in the [wiki](https://github.com/RESTFest/2018-Grand-Rapids/wiki) for yourself: 
 
