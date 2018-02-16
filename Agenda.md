@@ -1,6 +1,8 @@
 ## Agenda
 
-### Friday - April 20
+### Friday - April 20 - HackDay
+
+HackDay is a chance for all RESTFest participants to join together an collaborate on one or more projects.
 
 - 8:30 - 9:00 : Welcome, Breakfast
 - 9:00 - 12:30 : Hack day / Breakout Discussions
@@ -10,7 +12,11 @@
 - 5:00 - 7:00 : RESTFest Keynote (Cafe seating area)
 - 7:00 - 10:00 : GET /HangingOut
 
-### Saturday - April 21
+### Saturday - April 21 - TalkDay
+
+TalkDay is when [Everyone Talks and Everyone Listens](https://github.com/RESTFest/2018-Grand-Rapids/wiki/WhatIsRESTFest#everyone-speaks-everyone-listens). All attendees have the opportunity to share their thoughts and ideas in an open, supportive and positive environment of collaboration.
+
+We wrap up this year's REST Fest Midwest with our "REST Fest After Party" (details to come).
 
 - 8:30 - 9:30 : Welcome, Breakfast 
 - 9:30 - 10:30 : Feature Talks
