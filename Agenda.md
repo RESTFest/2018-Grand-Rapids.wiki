@@ -9,8 +9,8 @@ HackDay is a chance for all RESTFest participants to join together an collaborat
 - 12:30 - 1:30 : **Lunch**
 - 1:30 - 4:00 : Hack day / Breakout Discussions
 - 4:00 - 5:00 : Stand-Ups, Demos
-- 5:00 - 7:00 : RESTFest Keynote (Cafe seating area)
-- 7:00 - 10:00 : GET /HangingOut
+- 5:00 - 6:00 : RESTFest Keynote (Cafe seating area)
+- 6:00 - 10:00 : GET /HangingOut
 
 ### Saturday - April 21 - TalkDay
 
