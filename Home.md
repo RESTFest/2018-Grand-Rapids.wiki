@@ -13,6 +13,7 @@ Right in the heart of downtown Grand Rapids!
  * [[How to Participate|How-to-Participate]]
  * [[Code of Conduct|Code-of-Conduct]]
  * [[About Open Conferences|About]]
+ * [[Travel]]
 
 ### Join Us!
 Once you have a ticket, add a page [[here|people]] with some ideas for your talk. We'll look that this a few weeks before the conference and pick out a few as our feature talks. If you want to submit specific talks as a feature talks vs lightning talks, indicate that on your page!
