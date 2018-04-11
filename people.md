@@ -8,3 +8,4 @@ Please add your name, basic online persona info, and a bit about your talk. We w
 2. [[Eric Oestrich|Eric Oestrich]]
 3. [[Benjamin Young|bigbluehat]]
 4. [[Michael Tiller|xogeny]]
+5. [[Michael Hibay|hibaymj]]
