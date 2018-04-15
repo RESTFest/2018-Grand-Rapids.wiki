@@ -1,4 +1,4 @@
-Principal architect at Comcast, working on the platform behind the Xfinity Stream apps for mobile, web, Roku and Smart TV.
+Principal Architect at Comcast, working on the platform behind the Xfinity Stream apps for mobile, web, Roku and Smart TV.
 
 The API backend for our apps is a Hypermedia API and we work hard to take advantage of it.
 
