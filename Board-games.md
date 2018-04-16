@@ -7,7 +7,7 @@ Friday night we'll have space available to play some board games. List what you'
 - Monikers
 - Codenames
 
-I, [[Michael Tiller|xogeny]], have got a pretty extensive board game collection but I don't want to bring them all 😄.  So, I'll leave this here as a poll.  If you are interested in playing a game on this list, just add your GitHub handle after it.  Before I leave, I'll bring the top few (or none, if these don't interest people).
+I, [[Michael Tiller|xogeny]], have got a pretty extensive board game collection (~140) but I don't want to bring them all 😄.  So, I'll leave this list of some highlights here as a poll.  If you are interested in playing a game on this list, just add your GitHub handle after it.  Before I leave, I'll bring the top few (or none, if these don't interest people).
 
 - Liberté
 - Mythic Battles: Pantheon (Kickstarter edition)
