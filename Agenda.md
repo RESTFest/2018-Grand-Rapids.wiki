@@ -31,3 +31,4 @@ We wrap up this year's REST Fest Midwest with our "REST Fest After Party" (detai
 - 3:30 - 3:45 - **Break**
 - 3:45 - 5:00 : Final Talks and WrapUp
 - 6:30 - 9:00: REST Fest After Party
+  - At B.O.B.'s Brewery
