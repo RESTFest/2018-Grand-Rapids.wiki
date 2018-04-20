@@ -17,7 +17,7 @@ HackDay is a chance for all RESTFest participants to join together an collaborat
 
 TalkDay is when [Everyone Talks and Everyone Listens](https://github.com/RESTFest/2018-Grand-Rapids/wiki/WhatIsRESTFest#everyone-speaks-everyone-listens). All attendees have the opportunity to share their thoughts and ideas in an open, supportive and positive environment of collaboration.
 
-We wrap up this year's REST Fest Midwest with our "REST Fest After Party" (details to come).
+We wrap up this year's REST Fest Midwest with our "REST Fest After Party" at B.O.B.'s Brewery.
 
 - 8:30 - 9:30 : Welcome, Breakfast 
 - 9:30 - 10:30 : Feature Talks
