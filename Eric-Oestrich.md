@@ -9,3 +9,6 @@ Rails/Elixir developer interested in writing APIs.
 5in5 Ideas:
 - Handling crashes in your app with OTP
 - Elixir HTTP Client
+
+Projects:
+- https://github.com/oestrich/ex_venture
