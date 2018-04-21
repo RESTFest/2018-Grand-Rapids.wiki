@@ -30,15 +30,15 @@ We wrap up this year's REST Fest Midwest with our "REST Fest After Party" at B.O
   - [[Ben Greenberg]]: The Implication of Hyrum's Law on Hypermedia. ([Slides](http://www.bengreenberg.net/restfest/hyrumslaw.html))
   - [[Michael Hibay]]: RelMM: Lets talk about relationships.
 - 12:00 - 1:00 : **Lunch**
-- 1:00 - 2:00 : Feature Talks and 5in5 Talks
+- 1:00 - 2:15 : Feature Talks and 5in5 Talks
   - [[Patrick Foley]]: The business case for APIs (15 minutes?)
   - [[Shelby Switzer]]: Feature talk: Open data, civic tech, the semantic web, and the REST of us
   - [[Jon Ursenbach]]: Adventures in undocumented sport APIs
   - [[Dan Karwan]]: Balancing Architecture at Scale
+- 2:15 - 2:30 : **Break**
+- 2:30 - 3:30 : 5in5 Talks and Panel Discussions
   - [[Brad Spenla]]: Rich Clients ❤️ Hypermedia APIs
   - [[Adam Magaluk]]: Hypermedia and MQTT thought experiment
-- 2:00 - 2:15 : **Break**
-- 2:15 - 3:30 : 5in5 Talks and Panel Discussions
   - [[Jason Desrosiers]]: The Hypermedia Maturity Model
   - [[Aaron Hedges|dashron]]: Roads API
   - [[Benjamin Young|bigbluehat]]: Feature talk: Open Standards, Open Source, and Open APIs
