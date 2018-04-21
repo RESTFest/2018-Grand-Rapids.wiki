@@ -28,6 +28,7 @@ We wrap up this year's REST Fest Midwest with our "REST Fest After Party" at B.O
   - [[Bethany Oestrich]]
 - 12:00 - 1:00 : **Lunch**
 - 1:00 - 2:00 : Feature Talks and 5in5 Talks
+  - [[Shelby Switzer]]: Open Data
 - 2:00 - 2:15 : **Break**
 - 2:15 - 3:30 : 5in5 Talks and Panel Discussions
 - 3:30 - 3:45 - **Break**
