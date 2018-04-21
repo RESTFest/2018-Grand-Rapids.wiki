@@ -5,7 +5,7 @@ API Lead at Vimeo
 * https://twitter.com/sharpfarts
 
 #### 5in5 Ideas
-- The MLB API is bad
+- The MLB API was bad
 
 #### Projects
 * https://github.com/vimeo/mill
