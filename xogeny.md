@@ -22,5 +22,5 @@ server, but of actually using JSonata to describe _traversal of resources_ in
 the API and even leveraging the JSonata AST to efficiently query underlying data
 sources.
 
-Me on [GitHub](github.com/xogeny), [Twitter](http://twitter.com/mtiller) and
-[Medium](medium.com/@mtiller)
+Me on [GitHub](http://github.com/xogeny), [Twitter](http://twitter.com/mtiller) and
+[Medium](http://medium.com/@mtiller)
