@@ -22,7 +22,7 @@ We wrap up this year's REST Fest Midwest with our "REST Fest After Party" at B.O
 - 8:30 - 9:30 : Welcome, Breakfast 
 - 9:30 - 10:30 : Feature Talks
   - 9:00 - 10:00 [[Eric Oestrich]]: Let your app crash
-  - 10:00 - 10:30 [[Michael Tiller]]: JSONata
+  - 10:00 - 10:30 [[Michael Tiller|xogeny]]: JSONata
 - 10:30 - 10:45 : **Break**
 - 10:45 - 12:00 : 5in5 Talks and Panel Discussions
   - [[Doug Dusseau]]
