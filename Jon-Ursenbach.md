@@ -9,3 +9,4 @@ API Lead at Vimeo
 
 #### Projects
 * https://github.com/vimeo/mill
+* https://github.com/erunion/sport-api-specifications
