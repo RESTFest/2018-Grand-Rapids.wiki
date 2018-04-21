@@ -4,3 +4,5 @@ Working with enterprise customers to develop API design and development practice
 
 5in5 Talk:
 Balancing Architecture At Scale
+
+http://www.github.com/metaloki
