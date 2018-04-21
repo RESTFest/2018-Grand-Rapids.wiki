@@ -31,7 +31,7 @@ We wrap up this year's REST Fest Midwest with our "REST Fest After Party" at B.O
   - [[Patrick Foley]]: APIs are for people
 - 12:00 - 1:00 : **Lunch**
 - 1:00 - 2:00 : Feature Talks and 5in5 Talks
-  - [[Shelby Switzer]]: Open data, civic tech, the semantic web, and the REST of us
+  - [[Shelby Switzer]]: Feature talk: Open data, civic tech, the semantic web, and the REST of us
   - [[Jon Ursenbach]]: Adventures in undocumented sport APIs
   - [[Dan Karwan]]: Balancing Architecture at Scale
 - 2:00 - 2:15 : **Break**
