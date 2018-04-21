@@ -20,3 +20,4 @@ Please add your name, basic online persona info, and a bit about your talk. We w
 14. [[Brad Spenla]]
 15. [[Paul Hedges]]
 16. [[Doug Dusseau]]
+17. [[Patrick Foley]]
