@@ -7,4 +7,5 @@ https://twitter.com/PatrickFoley
 * Customer Support lead at Moraware for last 5 years (favorite part is supporting the API)
 
 ### 5in5 ideas
-APIs are for people
+* APIs are for people
+* Supporting a commercial API
