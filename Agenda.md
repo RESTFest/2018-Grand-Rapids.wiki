@@ -27,6 +27,7 @@ We wrap up this year's REST Fest Midwest with our "REST Fest After Party" at B.O
 - 10:45 - 12:00 : 5in5 Talks and Panel Discussions
   - [[Doug Dusseau]]
   - [[Bethany Oestrich]]
+  - [[Ben Greenberg]]: The Implication of Hyrum's Law on Hypermedia
 - 12:00 - 1:00 : **Lunch**
 - 1:00 - 2:00 : Feature Talks and 5in5 Talks
   - [[Shelby Switzer]]: Open data, civic tech, the semantic web, and the REST of us
