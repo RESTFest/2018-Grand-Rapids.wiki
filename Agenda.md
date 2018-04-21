@@ -24,6 +24,7 @@ We wrap up this year's REST Fest Midwest with our "REST Fest After Party" at B.O
   - [[Eric Oestrich]]: Let your app crash
 - 10:30 - 10:45 : **Break**
 - 10:45 - 12:00 : 5in5 Talks and Panel Discussions
+  -[[Bethany Oestrich]]
 - 12:00 - 1:00 : **Lunch**
 - 1:00 - 2:00 : Feature Talks and 5in5 Talks
 - 2:00 - 2:15 : **Break**
