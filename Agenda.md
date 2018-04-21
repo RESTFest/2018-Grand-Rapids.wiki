@@ -37,6 +37,7 @@ We wrap up this year's REST Fest Midwest with our "REST Fest After Party" at B.O
 - 2:15 - 3:30 : 5in5 Talks and Panel Discussions
   - [[Jason Desrosiers]]: The Hypermedia Maturity Model
   - [[Aaron Hedges|dashron]]: Roads API
+  - [[Dan Karwan]] Balancing Architecture at Scale
 - 3:30 - 3:45 - **Break**
 - 3:45 - 5:00 : Final Talks and WrapUp
 - 6:30 - 9:00: REST Fest After Party
