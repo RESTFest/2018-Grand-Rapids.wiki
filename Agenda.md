@@ -28,7 +28,7 @@ We wrap up this year's REST Fest Midwest with our "REST Fest After Party" at B.O
   - [[Doug Dusseau]]
   - [[Bethany Oestrich]]
   - [[Ben Greenberg]]: The Implication of Hyrum's Law on Hypermedia
-  - [[Patrick Foley]]: APIs are for people
+  - [[Patrick Foley]]: The business case for APIs
   - [[Michael Hibay]]: RelMM: Lets talk about relationships.
 - 12:00 - 1:00 : **Lunch**
 - 1:00 - 2:00 : Feature Talks and 5in5 Talks
