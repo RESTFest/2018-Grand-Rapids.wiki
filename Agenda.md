@@ -35,6 +35,7 @@ We wrap up this year's REST Fest Midwest with our "REST Fest After Party" at B.O
   - [[Shelby Switzer]]: Feature talk: Open data, civic tech, the semantic web, and the REST of us
   - [[Jon Ursenbach]]: Adventures in undocumented sport APIs
   - [[Dan Karwan]]: Balancing Architecture at Scale
+  - [[Brad Spenla]]: Rich Clients ❤️ Hypermedia APIs
 - 2:00 - 2:15 : **Break**
 - 2:15 - 3:30 : 5in5 Talks and Panel Discussions
   - [[Jason Desrosiers]]: The Hypermedia Maturity Model
