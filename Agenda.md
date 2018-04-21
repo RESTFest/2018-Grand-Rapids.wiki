@@ -36,6 +36,7 @@ We wrap up this year's REST Fest Midwest with our "REST Fest After Party" at B.O
   - [[Jon Ursenbach]]: Adventures in undocumented sport APIs
   - [[Dan Karwan]]: Balancing Architecture at Scale
   - [[Brad Spenla]]: Rich Clients ❤️ Hypermedia APIs
+  - [[Adam Magaluk]]: Hypermedia and MQTT thought experiment
 - 2:00 - 2:15 : **Break**
 - 2:15 - 3:30 : 5in5 Talks and Panel Discussions
   - [[Jason Desrosiers]]: The Hypermedia Maturity Model
